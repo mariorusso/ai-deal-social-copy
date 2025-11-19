@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍔 AI Deal & Social Copy Assistant  
+Generate titles, descriptions, captions, and hashtags for restaurant deals.
 
-## Getting Started
+A lightweight AI-powered marketing tool built with **Next.js, TypeScript, Tailwind, and OpenAI**.  
 
-First, run the development server:
+Live demo: https://ai-deal-social-copy.vercel.app/  
+By: Mario Russo
 
+---
+
+##🚀 Overview
+
+This AI-powered mini app creates marketing copy for restaurant deals across different tones and social channels.
+It’s designed to help restaurants quickly publish high-quality promotional text without needing a marketing team.
+
+## Users can enter:
+- Restaurant name
+- Deal details
+- Tone (Casual, Professional, Playful, etc.)
+- Channel (Instagram, Facebook, Website, TikTok)
+
+## The app generates:
+✅ Deal Title
+✅ Website Description
+✅ Social Caption
+✅ Suggested Hashtags
+
+Perfect for restaurants, marketers, or SaaS integrations like MealDeals.app. 
+
+---
+
+## 🧠 Features
+
+- AI-Generated copy using OpenAI Responses API
+- Instant preview of generated content
+- Multiple tone options for different brand voices
+- Social-channel optimized output
+- Fully responsive UI
+- Simple Next.js serverless API route
+- No backend database required
+
+---
+
+## 🛠️ Tech Stack
+- **Next.js 14 (App Router)**
+- **React + TypeScript**
+- **TailwindCSS**
+- **OpenAI API (Responses API)**
+- **Vercel Deployment**
+
+---
+
+ ## 🔧 Local Setup
+
+ ```bash
+  git clone https://github.com/mariorusso/ai-deal-social-copy.git
+  cd ai-deal-social-copy
+  npm install
+```
+Create your .env.local file:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+    OPENAI_API_KEY=your_api_key_here
+    npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 👨‍💻 Author
+**Mario Russo**
+Senior Full Stack Engineer (Frontend-Focused)
+Portfolio: https://russomario.com
+GitHub: https://github.com/mariorusso
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
