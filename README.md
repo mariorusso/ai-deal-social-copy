@@ -20,9 +20,13 @@ It’s designed to help restaurants quickly publish high-quality promotional tex
 - Channel (Instagram, Facebook, Website, TikTok)
 
 ## The app generates:
+
 ✅ Deal Title
+
 ✅ Website Description
+
 ✅ Social Caption
+
 ✅ Suggested Hashtags
 
 Perfect for restaurants, marketers, or SaaS integrations like MealDeals.app. 
