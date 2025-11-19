@@ -53,21 +53,24 @@ Perfect for restaurants, marketers, or SaaS integrations like MealDeals.app.
  ## 🔧 Local Setup
 
  ```bash
-  git clone https://github.com/mariorusso/ai-deal-social-copy.git
-  cd ai-deal-social-copy
-  npm install
+git clone https://github.com/mariorusso/ai-deal-social-copy.git
+cd ai-deal-social-copy
+npm install
 ```
 Create your .env.local file:
 ```bash
-    OPENAI_API_KEY=your_api_key_here
-    npm run dev
+OPENAI_API_KEY=your_api_key_here
+npm run dev
 ```
 
 ---
 
 ## 👨‍💻 Author
 **Mario Russo**
+
 Senior Full Stack Engineer (Frontend-Focused)
+
 Portfolio: https://russomario.com
+
 GitHub: https://github.com/mariorusso
 
